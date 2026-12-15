@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="JS/main.js" defer></script>
+  <title>[Votre activité] en [Votre territoire] | [Nom]</title>
+  <meta name="description" content="[Description de 140 à 160 caractères : qui vous êtes, pour qui, où.]">
+  <link rel="canonical" href="https://www.[domaine].fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="[Titre]">
+  <meta property="og:description" content="[Description]">
+  <meta property="og:image" content="https://www.[domaine].fr/img/partage.jpg">
+
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu principal</a>
+
+<!-- ===== EN-TÊTE ===== -->
+<header class="site">
+  <div class="c">
+    <a href="/"><img src="IMG/LOGO_pure_vision_white.png.webp" alt="[Nom] – accueil" width="50" height="20"></a>
+    <button id="bouton-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li class="sous-menu">
+          
+          <!-- <ul>
+            <li><a href="/agence/">À propos</a></li>
+            <li><a href="/recrutement/">Nous rejoindre</a></li>
+            <li><a href="/engagements/">Nos engagements</a></li>
+          </ul>
+        </li>
+         <li class="sous-menu">
+          <button aria-expanded="false">Nos services</button>
+          <ul>
+            <li><a href="/services/service-1/">[Service 1]</a></li>
+            <li><a href="/services/service-2/">[Service 2]</a></li>
+            <li><a href="/services/service-3/">[Service 3]</a></li>
+          </ul>
+        </li> --> 
+         <li><a href="/realisations/">L'agence </a></li>
+        <li><a href="/realisations/">Nos services </a></li>
+        <li><a href="/realisations/">Réalisations</a></li>
+        <li><a href="/actualites/">Actualités</a></li>
+      </ul>
+    </nav>
+    <a class="btn cta-entete" href="/devis/">Obtenir un devis</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-labelledby="h1">
+    <!-- Vidéo décorative, muette, avec bouton pause (RGAA 4.3 / WCAG 2.2.2). Poster = image de repli. -->
+    <video id="video-hero" autoplay muted loop playsinline poster="/img/hero.jpg" aria-hidden="true">
+      <source src="IMG/VIDEWO.mp4" type="video/mp4">
+    </video>
+    <button id="pause-video" type="button" aria-pressed="false">Mettre la vidéo en pause</button>
+    <div class="c">
+      <!-- <h1 id="h1">[Votre promesse en une phrase] en [territoire]</h1>
+      <p>[Deux lignes : ce que vous faites, pour qui, avec quel bénéfice concret.]</p>
+      <div class="actions"> 
+        <a class="btn" href="/devis/">Demander un devis gratuit</a>
+        <a class="btn sec" href="/realisations/">Voir nos réalisations</a> --> 
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOGOS CLIENTS (liste statique : pas de défilement automatique) ===== -->
+  <section class="logos" aria-labelledby="t-logos">
+    <div class="c">
+      <h2 id="t-logos" class="sr" style="font-size:1rem;text-align:center">Ils nous font confiance</h2>
+      <!-- Autorisation écrite de chaque client requise pour afficher son logo -->
+      <ul>
+        <li><img src="IMG/FRANCE TRAVAILLE.jpeg" alt="[Client 1]" width="120" height="40" loading="lazy"></li>
+        <li><img src="IMG/ORANGE.png" alt="[Client 2]" width="120" height="40" loading="lazy"></li>
+        <li><img src="IMG/PORSCHE.jpeg" alt="[Client 3]" width="120" height="40" loading="lazy"></li>
+        <li><img src="IMG/SGDM.jpeg" alt="[Client 4]" width="120" height="40" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== PRÉSENTATION ===== -->
+  <section aria-labelledby="t-presentation">
+    <div class="c duo">
+      <div>
+        <p class="sur-titre">VOTRE AGENCE AUDIOVISUELLE EN GUADELOUPE </p>
+        <h2 id="t-presentation">Vos idées en images </h2>
+        <p>Présent en Guadeloupe, Pure Vision est une agence audiovisuelle spécialisée dans la création de contenus sur mesure.
+De la captation vidéo à la post-production, nous accompagnons marques, institutions et entrepreneurs dans la réalisation de 
+projets visuels percutants, humains et porteurs de sens.</p>
+        <p>En tant qu’agence audiovisuelle en Guadeloupe, nous tirons parti de notre connaissance du territoire et de notre réseau local de professionnels</p>
+        <p> Notre force ? Une approche créative, locale, agile et orientée résultat.</p>
+        <div class="actions">
+          <a class="btn" href="/agence/">Qui sommes-nous ?</a>
+          <a class="btn sec" href="/realisations/">Nos réalisations</a>
+        </div>
+      </div>
+      <img src="IMG/PureVision-52-2048x1365.jpg" alt="[Description : l'équipe en situation de travail]" width="720" height="480" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section style="background:#fff;padding-top:0" aria-labelledby="t-services">
+    <div class="c">
+      <p class="sur-titre">NOTRE EXPÉRIENCE À VOTRE SERVICE</p>
+      <h2 id="t-services">Quelques chiffres qui parlent pour nous</h2>
+      <p>Chez Pure Vision, chaque projet est l’occasion de réaffirmer ce qui nous anime au quotidien : Créativité, exigence, engagement local, réactivité et transparence.</p>
+      <ul class="grille">
+        <li><article class="carte"><h3>+2000</h3><p>Projets réalisé</p></li>
+        <li><article class="carte"><h3>+250 </h3><p>Clients accompagnés</p></li>
+        <li><article class="carte"><h3>5 </h3><p>Domaine d'expérience</p></li>
+        <li><article class="carte"><h3> 95%</h3><p>De nos tournages réalisés dans la Caraïbe</p></li>
+       <!-- <li><article class="carte"><h3>Devis express</h3><p>Réponse sous [24 h] avec une proposition claire.</p><a href="/devis/">Demander un devis</a></article></li> -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== CHIFFRES CLÉS (chiffres réels et vérifiables uniquement) ===== 
+  <section class="chiffres" aria-labelledby="t-chiffres">
+    <div class="c">
+      <h2 id="t-chiffres">Notre expérience en chiffres</h2>
+      <dl>
+        <div><dd style="order:2">projets réalisés</dd><dt>[+000]</dt></div>
+        <div><dd>clients accompagnés</dd><dt>[+000]</dt></div>
+        <div><dd>domaines d'expertise</dd><dt>[0]</dt></div>
+        <div><dd>de clients fidèles</dd><dt>[00 %]</dt></div>
+      </dl>
+    </div>
+  </section> === -->
+
+  <!-- ===== RÉALISATIONS ===== -->
+  <section aria-labelledby="t-projets">
+    <div class="c">
+      <p class="sur-titre">UN APERÇU DE NOTRE SAVOIR-FAIRE EN ACTION</p>
+      <h2 id="t-projets">Nos dernières réalisations</h2>
+      <p>Chaque projet est une nouvelle histoire à raconter. Voici quelques exemples 
+        récents de productions menées pour nos clients. De la stratégie au rendu final, découvrez l’impact d’un accompagnement sur mesure.</p>
+      <ul class="grille">
+        <li>
+          <article class="projet">
+            <a href="/realisations/projet-1/" style="text-decoration:none">
+              <img src="IMG/CTIG.webp" alt="" width="640" height="360" loading="lazy">
+            
+              <div>
+                <p class="cat">PUBLICITÉ ET PROMO</p>
+                <h3>CTIG – Le tourisme sé nou tout</h3>
+                <!-- <span>Voir le projet<span class="sr-only"> [Client] – [Titre]</span></span> -->
+              </div>
+            </a>
+          </article>
+        </li>
+        <li>
+          <article class="projet">
+            <a href="/realisations/projet-1/" style="text-decoration:none">
+              <img src="IMG/CD2.webp" alt="" width="640" height="360" loading="lazy">
+            
+              <div>
+                <p class="cat">CRÉATION ARTISTIQUE ET DOCUMENTAIRE</p>
+                <h3>Conseil Départemental – Fort Delgrès</h3>
+                <!-- <span>Voir le projet<span class="sr-only"> [Client] – [Titre]</span></span> -->
+              </div>
+            </a>
+          </article>
+        </li>
+        <li>
+          <article class="projet">
+            <a href="/realisations/projet-1/" style="text-decoration:none">
+              <img src="IMG/CD3.webp" alt="" width="640" height="360" loading="lazy">
+            
+              <div>
+                <p class="cat">CRÉATION ARTISTIQUE ET DOCUMENTAIRE</p>
+                <h3>Conseil Départemental – Fort Fleur d'Épée</h3>
+                <!-- <span>Voir le projet<span class="sr-only"> [Client] – [Titre]</span></span> -->
+              </div>
+            </a>
+          </article>
+        </li>
+        <!-- Dupliquez le bloc <li> pour chaque projet -->
+      </ul>
+      <p style="margin-top:2rem"><a class="btn" href="/realisations/">Toutes nos réalisations</a></p>
+    </div>
+  </section>
+
+  <!-- ===== ZONES D'INTERVENTION ===== -->
+  <section class="zones" style="background:var(--clair)" aria-labelledby="t-zones">
+    <div class="c">
+      <p class="sur-titre">VOTRE PROJET, OÙ QUE VOUS SOYEZ</p>
+      <h2 id="t-zones">Nos zones d'intervention</h2>
+      <ul class="grille">
+        <li class="carte"><img src="IMG/GLP.png" alt="" width="120" height="120" style="margin:0 auto 1rem"><h3><a href="/zones/zone-1/">GUADELOUPE</a></h3></li>
+        <li class="carte"><img src="IMG/MADA.png" alt="" width="120" height="120" style="margin:0 auto 1rem"><h3><a href="/zones/zone-2/">MARTINIQUE</a></h3></li>
+        <li class="carte"><img src="IMG/FRANCE.jpeg" alt="" width="120" height="120" style="margin:0 auto 1rem"><h3><a href="/zones/zone-3/">MÉTROPOLE</a></h3></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== AVIS CLIENTS (avis réels, avec accord du client) ===== -->
+  <section aria-labelledby="t-avis">
+    <div class="c">
+      <p class="sur-titre">LEUR SATISFACTION EST NOTRE PLUS BELLE RÉCOMPENSE</p>
+      <h2 id="t-avis">Ils nous ont fait confiance</h2>
+      <ul class="grille">
+        <li class="carte">
+          <blockquote>
+            <p>« Pure Vison a su comprendre mes besoins et s'adapter à chaque instant, ce qui a rendu toute l'expérience agréable et sans stress.  »</p>
+            <footer>Orange, <time datetime="2024-11">Novembre 2024</time></footer>
+          </blockquote>
+        </li>
+        <li class="carte">
+          <blockquote>
+            <p>« Nous faisons très souvent appel à PURE VISION pourla réalisation de courtes vidéos. Elles nous permettent de mettre en avant nos evenements et les différents services que nous proposons.  »</p>
+            <footer>UDE-MEDEF, <time datetime="2025-02">Février 2025</time></footer>
+          </blockquote>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== APPEL FINAL ===== -->
+  <section class="final" aria-labelledby="t-final">
+    <div class="c">
+      <h2 id="t-final">Donnez vie à vos idées avec Pure Vision.</h2>
+      <a class="btn" href="/devis/">Obtenir un devis</a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== PIED DE PAGE ===== -->
+<footer class="site">
+  <div class="c">
+    <div class="cols">
+      <div>
+        <img src="IMG/LOGO_pure_vision_white.png.webp" alt="[Nom]" width="50" height="20" loading="lazy">
+        <p>Pure Vision – Créateurs d’images et d’émotions
+Nous donnons vie à vos idées à travers des vidéos impactantes, créatives et sur mesure. Installée au cœur des Antilles, notre équipe vous accompagne de la conception à la diffusion, avec une expertise locale et une vision globale.</p>
+        <ul>
+          <li><a href="[url-facebook]" rel="noopener">Facebook</a></li>
+          <li><a href="[url-instagram]" rel="noopener">Instagram</a></li>
+          <li><a href="[url-linkedin]" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <nav aria-labelledby="f-agence"><h2 id="f-agence">L'agence</h2>
+        <ul><li><a href="/agence/">Qui sommes-nous ?</a></li><li><a href="/recrutement/">Nous rejoindre</a></li><li><a href="/devis/">Contact</a></li><li><a href="/actualites/">Actualités</a></li></ul>
+      </nav>
+      <nav aria-labelledby="f-services"><h2 id="f-services">Nos services</h2>
+        <ul><li><a href="/services/service-1/">[Service 1]</a></li><li><a href="/services/service-2/">[Service 2]</a></li><li><a href="/services/service-3/">[Service 3]</a></li></ul>
+      </nav>
+      <nav aria-labelledby="f-legal"><h2 id="f-legal">Informations légales</h2>
+        <ul>
+          <li><a href="/mentions-legales/">Mentions légales</a></li>
+          <li><a href="/politique-de-confidentialite/">Politique de confidentialité</a></li>
+          <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/accessibilite/">Accessibilité : [statut]</a></li>
+          <li><a href="/cgv/">Conditions générales de vente</a></li>
+          <li><button type="button" id="gerer-cookies" style="background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px;padding:0">Gérer mes cookies</button></li>
+        </ul>
+      </nav>
+    </div>
+    <p>&copy; 2026 [Nom de l'entreprise]. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<!-- ===== BANDEAU COOKIES (« Tout refuser » aussi visible que « Tout accepter ») ===== -->
+<div id="cookies" role="dialog" aria-labelledby="cookies-t" hidden>
+  <h2 id="cookies-t" style="font-size:1.1rem">Vos choix concernant les cookies</h2>
+  <p>Nous utilisons des cookies pour [mesurer l'audience]. Vous pouvez les accepter, les refuser ou personnaliser. <a href="/cookies/">En savoir plus</a>.</p>
+  <button type="button" id="c-refuser">Tout refuser</button>
+  <button type="button" id="c-accepter">Tout accepter</button>
+  <button type="button" id="c-perso">Personnaliser</button>
+</div>
+
+
+</body>
+</html>
